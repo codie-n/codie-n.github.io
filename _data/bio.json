@@ -15,7 +15,8 @@
   },
   "interests": [
     { "name": "Software Development" },
-    { "name": "Networking" }
+    { "name": "Networking" },
+    { "name": "Fullstack" }
   ],
   "skills": [
     {
