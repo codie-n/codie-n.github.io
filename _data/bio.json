@@ -33,7 +33,7 @@
     },
     {
       "name": "Toolsets/OS",
-      "keywords": [ "Windows", "GitHub", "VSCode", "Docker", "UNIX", "Wireshark", "Vercel" ]
+      "keywords": [ "Windows", "GitHub", "VSCode", "Docker", "UNIX", "Wireshark", "Vercel", "Android Studio", "Firebase", "Supabase" ]
     }
   ],
   "education": [
