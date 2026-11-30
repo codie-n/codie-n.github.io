@@ -25,15 +25,15 @@
     },
     {
       "name": "Frameworks and Libraries",
-      "keywords": [ "Next.js", "Node.js", "React Bootstrap", "Tailwind CSS"]
+      "keywords": [ "Next.js", "Node.js", "React Bootstrap", "Tailwind CSS", "Zod" ]
     },
     {
       "name": "Databases",
-      "keywords": [ "PostgreSQL", "MySQL"]
+      "keywords": [ "PostgreSQL", "MySQL", "Firestore" ]
     },
     {
       "name": "Toolsets/OS",
-      "keywords": [ "Windows", "GitHub", "VSCode", "Docker", "UNIX", "Wireshark", "Vercel", "Android Studio", "Firebase", "Supabase" ]
+      "keywords": [ "Windows", "GitHub", "VSCode", "Docker", "UNIX", "Wireshark", "Vercel", "Android Studio", "Firebase", "Supabase", "SCORM" ]
     }
   ],
   "education": [
