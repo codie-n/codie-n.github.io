@@ -4,7 +4,7 @@ type: project
 image: img/REACH_Challenge.png
 title: "Beach Wheelchair"
 date: 2019
-published: true
+published: false
 labels:
   - Engineering
 summary: "My team modified a wheelchair to be usable on sand and the beach. This project was selected to be a finalist for the 2019 REACH Challenge."
