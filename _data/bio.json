@@ -16,20 +16,20 @@
   "interests": [
     { "name": "Software Development" },
     { "name": "Networking" },
-    { "name": "Fullstack" }
+    { "name": "Fullstack Engineering" }
   ],
   "skills": [
     {
       "name": "Languages",
-      "keywords": [ "C", "C++", "Java", "HTML/CSS/Javascript", "Python", "TypeScript", "SQL"]
+      "keywords": [ "C", "C++", "Java", "HTML", "CSS", "JavaScript", "Python", "TypeScript", "SQL", "Kotlin" ]
     },
     {
       "name": "Frameworks and Libraries",
-      "keywords": [ "Next.js", "Node.js", "React Bootstrap", "Tailwind CSS", "Zod" ]
+      "keywords": [ "Next.js", "Node.js", "React", "Bootstrap", "Tailwind CSS", "Zod" ]
     },
     {
       "name": "Databases",
-      "keywords": [ "PostgreSQL", "MySQL", "Firestore" ]
+      "keywords": [ "PostgreSQL", "MySQL", "Cloud Firestore" ]
     },
     {
       "name": "Toolsets/OS",
@@ -65,8 +65,10 @@
       "endDate": "Present",
       "summary": "Handle incoming documents, process interdepartmental files, archive old records",
       "highlights": [
-        "Check, submit, and approve documents",
-        "Work with other COE departments to fix issues with documents"
+        "Processed administrative and fiscal documents, ensuring accuracy and efficiency.",
+        "Maintained digital records and held data entry responsibilities.",
+        "Trained new student employees on how to process and intake new documents.",
+        " Checked and approved documents from other student employees."
       ]
     }
   ],
