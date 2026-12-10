@@ -14,7 +14,7 @@ summary: "A semester long group project for my ICS 466 class where 3 of us built
 ---
 
 <div class="text-center p-4">
-  <img width="500px" src="../img/tfsignin.png" class="img-thumbnail" >
+  <img width="250px" src="../img/tfsignin.png" class="img-thumbnail" >
 </div>
 
 ## Overview
