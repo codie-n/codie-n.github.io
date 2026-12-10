@@ -11,6 +11,7 @@ labels:
   - TypeScript
   - Zod
   - Firebase
+  - SCORM
 summary: "A semester long project for my ICS 496 class where 2 of us were tasked with contributing new learning activities to the John A. Burns School of Medicine's project Kukui Studio."
 ---
 
