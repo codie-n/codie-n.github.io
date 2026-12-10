@@ -9,7 +9,8 @@ labels:
   - Software Engineering
   - PostgreSQL
   - TypeScript
-  - ReactJS
+  - React
+  - Bootstrap
   - NextJS
 summary: "A group final project for my ICS 314 class where 4 of us built and designed an app made with the purpose of helping UH Manoa students meet people outside of their classes."
 ---
