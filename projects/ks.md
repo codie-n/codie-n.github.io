@@ -28,14 +28,14 @@ Kukui Studio is an interactive learning activity authoring platform developed fo
 
 My partner and I were each responsible for contributing 2 new types of learning activities. 1 was completely of our own design and the other was to fulfill a request from JABSOM faculty. 
 
-# Evidence Weighing
+### Evidence Weighing
 <div class="text-center p-4">
   <img width="1000px" src="../img/ewstudio.png" class="img-thumbnail" >
   <img width="1000px" src="../img/ewstudio2.png" class="img-thumbnail" >
 </div>
 Evidence Weighing allows students evaluate and weigh a set of evidences in relation to a claim or hypothesis. Instructors can customize the rating scale and optional feedback for each piece of evidence. The activity can be configured to have a show solution button and a retry button as well. The SCORM zip allows the activity's scores to automatically be inputted into the LMS's gradebook.
 
-# Infinite Scroll
+### Infinite Scroll
 <div class="text-center p-4">
   <img width="1000px" src="../img/isstudio.png" class="img-thumbnail" >
   <img width="1000px" src="../img/isstudio2.png" class="img-thumbnail" >
